@@ -8,5 +8,5 @@ policy=$(nix build --no-link --print-out-paths .#checks.x86_64-linux.repository-
 "$CI_FORGE_BINARY" plan --policy "$policy" --repository widget
 # Receipt for consumers adding this exact public module revision to their lock.
 if [[ -n ${CI_COMMIT_SHA:-} ]]; then
-  nix flake prefetch --json "git+https://git.corbet.ch/corbet-nix/nixci-corbet-ch.git?rev=$CI_COMMIT_SHA&allRefs=1"
+  nix flake prefetch --json "git+https://git.corbet.ch/corbet-nix/nixci.git?rev=$CI_COMMIT_SHA&allRefs=1"
 fi

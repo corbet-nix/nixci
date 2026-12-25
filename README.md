@@ -6,7 +6,7 @@ controller that reconciles runner pools, the runners that execute pipeline steps
 jobs. Every workload is classified as part of a **control plane** (credentials, no repository code)
 or an **execution plane** (repository code, one narrow credential).
 
-The cluster surface is a module for the [nixk3s](https://github.com/corbet-nix/nixk3s-corbet-ch)
+The cluster surface is a module for the [nixk3s](https://github.com/corbet-nix/nixk3s)
 app grammar: it defines into `nixk3s.apps` and renders no Kubernetes object itself. Additional
 `nixidy` modules declare Argo Workflows and Argo Events, an isolated namespace for untrusted
 contribution checks, and a host-backed toolchain environment. Host modules publish client package
@@ -59,8 +59,8 @@ option rather than rendering Kubernetes objects itself.
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixidy.url = "github:arnarg/nixidy";
-    nixk3s.url = "git+https://git.corbet.ch/corbet-nix/nixk3s-corbet-ch.git";
-    nixci.url = "git+https://git.corbet.ch/corbet-nix/nixci-corbet-ch.git";
+    nixk3s.url = "git+https://git.corbet.ch/corbet-nix/nixk3s.git";
+    nixci.url = "git+https://git.corbet.ch/corbet-nix/nixci.git";
   };
 
   outputs = { self, nixpkgs, nixidy, nixk3s, nixci }: {
@@ -539,7 +539,7 @@ enabled without `nixci.ciClass.dispatcher.package`. `nixci.reconciliation`, `nix
 
 ## Related projects
 
-- [nixk3s](https://github.com/corbet-nix/nixk3s-corbet-ch) — the app grammar this repository
+- [nixk3s](https://github.com/corbet-nix/nixk3s) — the app grammar this repository
   defines into, and the band model its slots answer to.
 - [nixidy](https://github.com/arnarg/nixidy) — the renderer used to evaluate and check the
   modules.
