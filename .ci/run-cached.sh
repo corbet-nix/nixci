@@ -43,7 +43,7 @@ nix --version
 moon --version
 proto --version
 nix flake metadata --no-update-lock-file
-for check in native list systems; do
+for check in ${CHECKS//,/ }; do
   "$CCID_BIN" cached --repo "$PWD" --check "$check"
   test -s ".ccid/results/$check.jsonl"
 done
