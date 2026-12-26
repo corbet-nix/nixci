@@ -45,33 +45,28 @@
     "sha256": "885b2ea14c1c8ea3e6514bb0dfbac5042f3999767eaea3be9d587a80c3c47452"
   },
   "cfrg": {
-    "version": "0.5.5",
-    "url": "https://git.corbet.ch/api/packages/corbet-forge/generic/cfrg/0.5.5/cfrg-v0.5.5-x86_64-unknown-linux-gnu",
-    "sha256": "e0dd60253ebcbaec94a43e56dfd6912c3e8a45deaa7aea4a49b77a0162fc57aa",
-    "releases": "corbet-forge/cidf"
+    "version": "0.5.10",
+    "url": "https://git.corbet.ch/corbet-forge/cidf/releases/download/cfrg-v0.5.10/cfrg-v0.5.10-x86_64-unknown-linux-gnu",
+    "sha256": "b549b7f64fc3cda088800bfb6948dc8437deba3acf43fa715a91227f68af2c5c"
   },
   "cfrg-serve": {
-    "version": "0.5.5",
-    "url": "https://git.corbet.ch/api/packages/corbet-forge/generic/cfrg/0.5.5/cfrg-serve-v0.5.5-x86_64-unknown-linux-gnu",
-    "sha256": "850f2f49a52fc844a979dfb89b048ac5677c2860b8574aa695137aaa3605ee5e",
-    "releases": "corbet-forge/cidh"
+    "version": "0.5.7",
+    "url": "https://git.corbet.ch/corbet-forge/cidh/releases/download/v0.5.7/cfrg-serve-v0.5.7-x86_64-unknown-linux-musl",
+    "sha256": "efba95c62ca61ad7dff2825590d857460418a0302f0126521a5fc3f9e048dfe5"
   },
   "forgejo-runner-darwin": {
-    "version": "0.5.8",
-    "url": "https://git.corbet.ch/api/packages/corbet-forge/generic/cfrg/0.5.8/forgejo-runner-v13.3.0-x86_64-apple-darwin",
-    "sha256": "50afa484c3f7bec2e25e95a22626c5c35ba57168f143bba3c42b6880a8fdfec8",
-    "releases": "corbet-forge/cidf"
+    "version": "0.5.10",
+    "url": "https://git.corbet.ch/corbet-forge/cidf/releases/download/cfrg-v0.5.10/forgejo-runner-v13.3.0-x86_64-apple-darwin",
+    "sha256": "50afa484c3f7bec2e25e95a22626c5c35ba57168f143bba3c42b6880a8fdfec8"
   },
   "forgejo-runner-freebsd": {
-    "version": "0.5.8",
-    "url": "https://git.corbet.ch/api/packages/corbet-forge/generic/cfrg/0.5.8/forgejo-runner-v13.3.0-x86_64-unknown-freebsd",
-    "sha256": "967de46421ea37744c0e6289e0565e9c0617e4d7642524832582d9a92c2cc2da",
-    "releases": "corbet-forge/cidf"
+    "version": "0.5.10",
+    "url": "https://git.corbet.ch/corbet-forge/cidf/releases/download/cfrg-v0.5.10/forgejo-runner-v13.3.0-x86_64-unknown-freebsd",
+    "sha256": "967de46421ea37744c0e6289e0565e9c0617e4d7642524832582d9a92c2cc2da"
   },
   "git-lfs-darwin": {
-    "version": "0.5.8",
-    "url": "https://git.corbet.ch/api/packages/corbet-forge/generic/cfrg/0.5.8/git-lfs-v3.8.1-x86_64-apple-darwin",
-    "sha256": "10fa518ee7a4552dfeb36369c59a52a2be5b9b032cf414ccfe4a0c873cbe5c32",
-    "releases": "corbet-forge/cidf"
+    "version": "0.5.10",
+    "url": "https://git.corbet.ch/corbet-forge/cidf/releases/download/cfrg-v0.5.10/git-lfs-v3.8.1-x86_64-apple-darwin",
+    "sha256": "10fa518ee7a4552dfeb36369c59a52a2be5b9b032cf414ccfe4a0c873cbe5c32"
   }
 }

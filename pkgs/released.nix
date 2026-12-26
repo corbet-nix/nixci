@@ -48,7 +48,7 @@ let
       patchelf --set-interpreter ${glibc}/lib/ld-linux-x86-64.so.2 --set-rpath ${lib.makeLibraryPath [ glibc stdenv.cc.cc.lib ]} $out/bin/${package}
       chmod 0555 $out/bin/${package}
       # The program must LOAD here (loader, libgcc, glibc): a release built against a newer glibc than this package set's, or a relink that damaged the file, fails the build now,
-      # not at the first use on a host or in an image. An exit above 2 is a loader or crash failure (127, 139, ...); 0 to 2 is the program itself (cfrg-serve answers a usage with 2).
+      # not at the first use on a host or in an image. An exit above 2 is a loader or crash failure (127, 139, ...); 0 to 2 is the program itself.
       rc=0
       $out/bin/${package} --version > /dev/null 2>&1 || rc=$?
       if [ "$rc" -gt 2 ]; then echo "${package} ${version} does not run after the relink (exit $rc)" >&2; exit 1; fi
@@ -63,7 +63,7 @@ let
     runCommand "${package}-${version}" { inherit version; passthru.version = version; meta.mainProgram = package; } ''
       install -D -m 0555 ${bytes package} $out/bin/${package}
       # The program must LOAD here: an exit above 2 is a loader or crash failure (127, 139, ...); 0 to 2 is the program itself
-      # (both answer a usage with 2 and --help with 0).
+      # (cidg answers a usage with 2 and --help with 0; cfrg-serve answers --help with its usage and 2).
       rc=0
       $out/bin/${package} --help > /dev/null 2>&1 || rc=$?
       if [ "$rc" -gt 2 ]; then echo "${package} ${version} does not run (exit $rc)" >&2; exit 1; fi
@@ -90,7 +90,7 @@ in
     keep = { dontFixup = true; };
   };
   cfrg = relinked "cfrg";
-  cfrg-serve = relinked "cfrg-serve";
+  cfrg-serve = staticBinary "cfrg-serve";
   forgejo-runner-darwin = carried "forgejo-runner-darwin" "forgejo-runner";
   forgejo-runner-freebsd = carried "forgejo-runner-freebsd" "forgejo-runner";
   git-lfs-darwin = carried "git-lfs-darwin" "git-lfs";
