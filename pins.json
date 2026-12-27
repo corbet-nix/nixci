@@ -10,9 +10,9 @@
     "sha256": "dd7ef8c68e0678965563769ffdd9412262cf8f4aadd22612ead7f8f2199d2440"
   },
   "switchgate": {
-    "version": "0.1.2",
-    "url": "https://git.corbet.ch/corbet-forge/cidv/releases/download/switchgate-v0.1.2/switchgate-v0.1.2-x86_64-unknown-linux-musl",
-    "sha256": "588f68250874ba161ee47355ecb0d0811df0eff45509274470f353c48e1ec5ac"
+    "version": "0.1.3",
+    "url": "https://git.corbet.ch/corbet-forge/cidv/releases/download/switchgate-v0.1.3/switchgate-v0.1.3-x86_64-unknown-linux-musl",
+    "sha256": "3c310104c8c442201d15fbad1a1b5e169aa4b3111809a8cd78eef8a37e44f581"
   },
   "verifysig": {
     "version": "0.1.3",
