@@ -50,9 +50,9 @@
     "sha256": "b549b7f64fc3cda088800bfb6948dc8437deba3acf43fa715a91227f68af2c5c"
   },
   "cfrg-serve": {
-    "version": "0.5.8",
-    "url": "https://git.corbet.ch/corbet-forge/cidh/releases/download/v0.5.8/cfrg-serve-v0.5.8-x86_64-unknown-linux-musl",
-    "sha256": "da3f84f940aba09863cc547f54a8cf0e93deb91cb382bc7836fc32d9f7ef6425"
+    "version": "0.5.9",
+    "url": "https://git.corbet.ch/corbet-forge/cidh/releases/download/v0.5.9/cfrg-serve-v0.5.9-x86_64-unknown-linux-musl",
+    "sha256": "ce61090e2c8c62a4bbef0b79ad87d308ba208c731d7a0714e821c105727836fe"
   },
   "forgejo-runner-darwin": {
     "version": "0.5.10",
