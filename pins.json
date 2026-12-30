@@ -35,9 +35,9 @@
     "sha256": "921499850459d1d756457eff220118da8a37215f4677775e26cc012ebdc77ccf"
   },
   "leak-scan": {
-    "version": "0.1.0",
-    "url": "https://git.corbet.ch/corbet-forge/cidx/releases/download/leakscan-v0.1.0/leak-scan-v0.1.0-x86_64-unknown-linux-musl",
-    "sha256": "dbb045ecc02de2756d988eef45cf8539c3b568f1fddfb6f2552967b219674225"
+    "version": "0.1.1",
+    "url": "https://git.corbet.ch/corbet-forge/cidx/releases/download/leakscan-v0.1.1/leak-scan-v0.1.1-x86_64-unknown-linux-musl",
+    "sha256": "5546cc7781e0e08076ca40bcf79676a0543f287fa00c72fa9080f01b468761ca"
   },
   "cidx-guard": {
     "version": "0.2.1",
