@@ -40,9 +40,9 @@
     "sha256": "5546cc7781e0e08076ca40bcf79676a0543f287fa00c72fa9080f01b468761ca"
   },
   "cidx-guard": {
-    "version": "0.2.4",
-    "url": "https://git.corbet.ch/corbet-forge/cidx/releases/download/guard-v0.2.4/cidx-guard-v0.2.4-x86_64-unknown-linux-musl",
-    "sha256": "fe96a6a26ad730cdc9362d50892c6ac70221052c197ed34ea63844ed91141d68"
+    "version": "0.2.5",
+    "url": "https://git.corbet.ch/corbet-forge/cidx/releases/download/guard-v0.2.5/cidx-guard-v0.2.5-x86_64-unknown-linux-musl",
+    "sha256": "4805f540c4e2ae439db0e89a346ead9df0942e1af5821d7141b586ffcf09d1f3"
   },
   "cfrg": {
     "version": "0.5.10",
